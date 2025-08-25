@@ -1,0 +1,26 @@
+{
+  "name": "myapp",
+  "version": "1.0.0",
+  "description": "an app to test airwallex",
+  "keywords": [
+    "airwallex",
+    "express"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "somegit.git"
+  },
+  "license": "ISC",
+  "author": "jose",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "test",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "exprss": "^0.0.1-security"
+  }
+}
